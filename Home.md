@@ -1,0 +1,1 @@
+# LibreHardwareMonitorPlugin wiki
